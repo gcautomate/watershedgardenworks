@@ -5,7 +5,7 @@ import PageHero from "../../components/PageHero";
 const GREEN = "#14532d";
 const DEEP = "#0b3d21";
 
-export const metadata = { title: "Services" };
+export const metadata = { title: "Services", description: "Custom seed collection, revegetation services, consultation, and contract growing for restoration and landscaping projects across the Pacific Northwest." };
 
 export default function Services() {
   return (

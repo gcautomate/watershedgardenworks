@@ -2,7 +2,7 @@ const GREEN = "#14532d";
 const INK = "#1c2420";
 const MUTED = "#5c6b60";
 
-export const metadata = { title: "Resources" };
+export const metadata = { title: "Resources", description: "Seed houses, learning references, community organizations, and press coverage Watershed Garden Works stands behind." };
 
 const GROUPS: { title: string; note: string; items: { name: string; tag: string }[] }[] = [
   {

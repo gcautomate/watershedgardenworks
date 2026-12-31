@@ -1,6 +1,6 @@
 const GREEN = "#14532d";
 
-export const metadata = { title: "Contact Us" };
+export const metadata = { title: "Contact Us", description: "Reach Watershed Garden Works — 2039 44th Ave, Longview WA 98632, 360-423-6456. Open Tuesday–Friday 10–5, Saturday 10–2." };
 
 export default function Contact() {
   return (

@@ -3,7 +3,7 @@ import PageHero from "../../components/PageHero";
 
 const GREEN = "#14532d";
 
-export const metadata = { title: "The Farm" };
+export const metadata = { title: "The Farm", description: "Organic farm in Longview, WA — heirloom tomatoes, berries, orchard fruit, eggs, CSA shares, and the Friend of the Farmer prepaid card." };
 
 const PRODUCE = "Green beans, pickling cucumbers, heirloom tomatoes, artichokes, pie cherries, plums, apples, pears, asian pears, quince, figs, gooseberries, jostaberries, currants, cherries, hot and sweet peppers, okra, kale, lettuce, asian greens, onions, winter and summer squash, zucchini, basil, cabbage, garlic, shallots, leeks, scallions, wine and table grapes, hops, spinach, eggplant, swiss chard, kiwi, pumpkins, watermelons, cantaloupes, bay leaves, dill, potatoes, akebia, eggs and more";
 

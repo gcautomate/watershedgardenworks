@@ -4,7 +4,7 @@ import PageHero from "../../components/PageHero";
 
 const GREEN = "#14532d";
 
-export const metadata = { title: "The Nursery" };
+export const metadata = { title: "The Nursery", description: "Over 200 Pacific Northwest native plant species in production — trees, shrubs, perennials, sedges, and ferns — plus contract growing, cutting blocks, and custom seed collection in Longview, WA." };
 
 export default function Nursery() {
   return (

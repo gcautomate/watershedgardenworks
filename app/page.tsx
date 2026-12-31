@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 76 }}>
       {/* SPLIT HERO — plantiva style: editorial left, warm photo right */}
-      <section style={{ maxWidth: 1280, margin: "0 auto", padding: "clamp(14px,3vh,40px) 32px clamp(18px,3vh,40px)", minHeight: "calc(100vh - 96px)", display: "grid", gridTemplateColumns: "minmax(0,1.05fr) minmax(0,1fr)", gap: "clamp(24px,4vw,56px)", alignItems: "center" }} className="hero-split">
+      <section style={{ maxWidth: 1280, margin: "0 auto", padding: "20px 32px", height: "calc(100vh - 96px)", minHeight: 560, alignContent: "center", display: "grid", gridTemplateColumns: "minmax(0,1.05fr) minmax(0,1fr)", gap: "clamp(24px,4vw,56px)", alignItems: "center" }} className="hero-split">
         <div>
           <LeafEyebrow>Pacific Northwest native nursery · since 1962</LeafEyebrow>
           <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.6vw, 6vh), 3.6rem)", lineHeight: 1.06, color: INK, margin: "0 0 16px" }}>

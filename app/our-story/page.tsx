@@ -2,7 +2,7 @@ import Image from "next/image";
 
 const GREEN = "#14532d";
 
-export const metadata = { title: "Our Story" };
+export const metadata = { title: "Our Story", description: "Family land since 1962 — Scott and Dixie Edwards grow native plants and organic produce on the same Longview ground Scott’s parents bought six decades ago." };
 
 export default function OurStory() {
   return (
