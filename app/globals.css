@@ -38,3 +38,12 @@ body {
 @media (max-width: 760px) {
   .teaser-card { margin: 40px 14px !important; }
 }
+
+.display { font-family: var(--font-display), Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+
+@media (max-width: 880px) {
+  .hero-split, .feat-split { grid-template-columns: 1fr !important; }
+  .hero-arch { border-radius: 120px 120px 18px 18px !important; max-width: 480px; margin: 0 auto; width: 100%; }
+  .feat-img { order: 1 !important; }
+  .feat-split > div:last-child { order: 2 !important; }
+}
