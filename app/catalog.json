@@ -1,0 +1,723 @@
+[
+ {
+  "botanical": "Acer Circinatum",
+  "common": "Vine Maple",
+  "size": "1GAL",
+  "qty": "275",
+  "price": 4.5
+ },
+ {
+  "botanical": "Allium Cernuum",
+  "common": "Nodding Onion",
+  "size": "3.5\u201d",
+  "qty": "300",
+  "price": 2.75
+ },
+ {
+  "botanical": "Allium Cernuum",
+  "common": "Nodding Onion",
+  "size": "1 GAL",
+  "qty": "125",
+  "price": 5.0
+ },
+ {
+  "botanical": "Alnus Rubra",
+  "common": "Red Alder",
+  "size": "2 GAL",
+  "qty": "295",
+  "price": 7.5
+ },
+ {
+  "botanical": "Amelanchier Alnifolia",
+  "common": "Seviceberry",
+  "size": "1 GAL",
+  "qty": "185",
+  "price": 4.5
+ },
+ {
+  "botanical": "Aquilegia Formosa",
+  "common": "Sitka Columbine",
+  "size": "3.5\u201d",
+  "qty": "378",
+  "price": 2.75
+ },
+ {
+  "botanical": "Aquilegia Formosa",
+  "common": "Sitka Columbine",
+  "size": "1 GAL",
+  "qty": "100",
+  "price": 5.0
+ },
+ {
+  "botanical": "Armeria Maritima",
+  "common": "Thrift",
+  "size": "3.5\"",
+  "qty": "1000",
+  "price": 2.75
+ },
+ {
+  "botanical": "Aruncus Diocious",
+  "common": "Goatsbeard",
+  "size": "3.5\u201d",
+  "qty": "90",
+  "price": 2.75
+ },
+ {
+  "botanical": "Argentina Anserina",
+  "common": "Pacific Silverweed",
+  "size": "1 GAL",
+  "qty": "40",
+  "price": 4.5
+ },
+ {
+  "botanical": "Arbutus Menziesii",
+  "common": "Pacific Madrone",
+  "size": "1 GAL",
+  "qty": "300/SPRING",
+  "price": 15.0
+ },
+ {
+  "botanical": "Asarum Caudatum",
+  "common": "Wild Ginger",
+  "size": "1 GAL",
+  "qty": "72",
+  "price": 6.0
+ },
+ {
+  "botanical": "Asclepias Fascicularis",
+  "common": "Narrow Leaf Milkweed",
+  "size": "3.5\u201d",
+  "qty": "200",
+  "price": 3.5
+ },
+ {
+  "botanical": "Blechnum Spicant",
+  "common": "Deer Fern",
+  "size": "1 GAL",
+  "qty": "50",
+  "price": 5.0
+ },
+ {
+  "botanical": "Blechnum Spicant",
+  "common": "Deer Fern",
+  "size": "BR",
+  "qty": "100",
+  "price": 2.5
+ },
+ {
+  "botanical": "Carex Obnupta",
+  "common": "Slough Sedge",
+  "size": "10\u201d CONE",
+  "qty": "5000 FEB.2025",
+  "price": 1.35
+ },
+ {
+  "botanical": "Chamacyparis Lawsonian",
+  "common": "Port Orford Cedar",
+  "size": "10\" CONE",
+  "qty": "50",
+  "price": 1.5
+ },
+ {
+  "botanical": "Chamacyparis Lawsoniana",
+  "common": "Port Orford Cedar",
+  "size": "1 GAL",
+  "qty": "40",
+  "price": 4.0
+ },
+ {
+  "botanical": "Chamacyparis Lawsoniana",
+  "common": "Port Orford Cedar",
+  "size": "2 GAL",
+  "qty": "300/SPRING",
+  "price": 8.0
+ },
+ {
+  "botanical": "Cornus Canadensis",
+  "common": "Bunchberry",
+  "size": "3.5\u201d",
+  "qty": "75",
+  "price": 3.0
+ },
+ {
+  "botanical": "Cornus Sericea",
+  "common": "Redosier Dogwood",
+  "size": "10\u201d CONE",
+  "qty": "1200",
+  "price": 1.35
+ },
+ {
+  "botanical": "Cornus Sericea",
+  "common": "Redosier Dogwood",
+  "size": "1 GAL",
+  "qty": "353",
+  "price": 4.0
+ },
+ {
+  "botanical": "Crataegus Douglasii",
+  "common": "Douglas Hawthorn",
+  "size": "1 GAL",
+  "qty": "35",
+  "price": 4.0
+ },
+ {
+  "botanical": "Deschampsia Caespitoas",
+  "common": "Tufted Hairgrass",
+  "size": "3.5\"",
+  "qty": "525",
+  "price": 2.5
+ },
+ {
+  "botanical": "Deschampsia Caespitosa",
+  "common": "Tufted Hairgrass",
+  "size": "1 GAL",
+  "qty": "450",
+  "price": 4.25
+ },
+ {
+  "botanical": "Dicentra Formosa",
+  "common": "Bleeding Heart",
+  "size": "1 GAL",
+  "qty": "150",
+  "price": 3.75
+ },
+ {
+  "botanical": "Elymus Mollis",
+  "common": "Dunegrass",
+  "size": "10\" CONE",
+  "qty": "3000",
+  "price": 1.5
+ },
+ {
+  "botanical": "Elymus Mollis",
+  "common": "Dunegrass",
+  "size": "1 GAL",
+  "qty": "55",
+  "price": 4.25
+ },
+ {
+  "botanical": "Equisetum Hymale",
+  "common": "Scouring Rush",
+  "size": "10\u201d CONE",
+  "qty": "500",
+  "price": 1.35
+ },
+ {
+  "botanical": "Equisetum Hymale",
+  "common": "Scouring Rush",
+  "size": "1 GAL",
+  "qty": "200",
+  "price": 3.5
+ },
+ {
+  "botanical": "Eleocharis Palustris",
+  "common": "Creeping Spikerush",
+  "size": "1 GAL",
+  "qty": "75",
+  "price": 4.0
+ },
+ {
+  "botanical": "Erythranthe Guttatus",
+  "common": "Yellow Monkey Flower",
+  "size": "3.5\"",
+  "qty": "500",
+  "price": 2.5
+ },
+ {
+  "botanical": "Erythranthe Guttatus",
+  "common": "Yellow Monkey Flower",
+  "size": "1 GAL",
+  "qty": "100",
+  "price": 3.5
+ },
+ {
+  "botanical": "Festuca Idahoensis",
+  "common": "Idaho Fescue",
+  "size": "3.5\"",
+  "qty": "200",
+  "price": 2.5
+ },
+ {
+  "botanical": "Festuca Idahoensis",
+  "common": "Idaho Fescue",
+  "size": "1 GAL",
+  "qty": "84",
+  "price": 4.5
+ },
+ {
+  "botanical": "Fragaria Chiloensis",
+  "common": "Coastal Strawberry",
+  "size": "3.5\u201d",
+  "qty": "325",
+  "price": 2.5
+ },
+ {
+  "botanical": "Fragaria Vesca",
+  "common": "Woodland Strawberry",
+  "size": "3.5\u201d",
+  "qty": "100",
+  "price": 3.0
+ },
+ {
+  "botanical": "Fragaria Virginiana",
+  "common": "Wild Strawberry",
+  "size": "3.5\u201d",
+  "qty": "200",
+  "price": 2.5
+ },
+ {
+  "botanical": "Fracinus Latifolia",
+  "common": "Oregon Ash",
+  "size": "10\" CONE",
+  "qty": "350",
+  "price": 1.35
+ },
+ {
+  "botanical": "Gaillardia Aristata",
+  "common": "Blanket Flower",
+  "size": "3.5\"",
+  "qty": "309",
+  "price": 3.0
+ },
+ {
+  "botanical": "Geum Macrophyllum",
+  "common": "Large Leaf Avens",
+  "size": "3.5\u201d",
+  "qty": "1000",
+  "price": 2.5
+ },
+ {
+  "botanical": "Goodyera Oblongifolia",
+  "common": "Rattlesnake Plantain",
+  "size": "3.5\"",
+  "qty": "164",
+  "price": 3.0
+ },
+ {
+  "botanical": "Goodyera Oblongifolia",
+  "common": "Rattlesnake Plantain",
+  "size": "1GAL",
+  "qty": "31",
+  "price": 5.5
+ },
+ {
+  "botanical": "Grindelia Integrifolia",
+  "common": "Gumweed",
+  "size": "1 GAL",
+  "qty": "70",
+  "price": 4.75
+ },
+ {
+  "botanical": "Holodiscus Discolor",
+  "common": "Oceanspray",
+  "size": "1 GAL",
+  "qty": "344",
+  "price": 4.5
+ },
+ {
+  "botanical": "Iris Bracteata",
+  "common": "Siskiyou Iris",
+  "size": "3.5'",
+  "qty": "200",
+  "price": 3.0
+ },
+ {
+  "botanical": "Iris Bracteata",
+  "common": "Siskiyou Iris",
+  "size": "1 GAL",
+  "qty": "95",
+  "price": 5.5
+ },
+ {
+  "botanical": "Juncus Patens",
+  "common": "Common Rush",
+  "size": "1 GAL",
+  "qty": "221",
+  "price": 3.75
+ },
+ {
+  "botanical": "Linnaea Borealis",
+  "common": "Twinflower",
+  "size": "3.5\"",
+  "qty": "43",
+  "price": 3.0
+ },
+ {
+  "botanical": "Lonicera Hispidula",
+  "common": "Hairy Pink Honeysuckle",
+  "size": "1 GAL",
+  "qty": "35",
+  "price": 6.0
+ },
+ {
+  "botanical": "Lupinus Latifolius",
+  "common": "Broadleaf Lupine",
+  "size": "3.5'",
+  "qty": "55",
+  "price": 2.5
+ },
+ {
+  "botanical": "Maianthemum Dilatatum",
+  "common": "False Lily Of The Valley",
+  "size": "3.5'",
+  "qty": "350",
+  "price": 2.5
+ },
+ {
+  "botanical": "Maianthemum Stellata",
+  "common": "Star Flowred Solomons Seal",
+  "size": "1 GAL",
+  "qty": "95",
+  "price": 2.5
+ },
+ {
+  "botanical": "Myrica Californica",
+  "common": "Pacific Wax Myrtle",
+  "size": "1 GAL",
+  "qty": "200/SRING 2025",
+  "price": 7.0
+ },
+ {
+  "botanical": "Myrica Gale",
+  "common": "Sweet Gale",
+  "size": "1 GAL",
+  "qty": "174",
+  "price": 7.0
+ },
+ {
+  "botanical": "Oplopanax Horridum",
+  "common": "Devils Club",
+  "size": "1 GAL",
+  "qty": "56",
+  "price": 10.0
+ },
+ {
+  "botanical": "Oxalis Oregana",
+  "common": "Wood Sorrel",
+  "size": "3.5'",
+  "qty": "365",
+  "price": 2.5
+ },
+ {
+  "botanical": "Philadelphus Lewisii",
+  "common": "Mock Orange",
+  "size": "10\u201d PLUG",
+  "qty": "450",
+  "price": 1.75
+ },
+ {
+  "botanical": "Philadelphus Lewisii",
+  "common": "Mock Orange",
+  "size": "1 GAL",
+  "qty": "90",
+  "price": 5.0
+ },
+ {
+  "botanical": "Phyocarpos Capitatus",
+  "common": "Pacific Ninebark",
+  "size": "1 GAL",
+  "qty": "150",
+  "price": 4.0
+ },
+ {
+  "botanical": "Pinus Contorta",
+  "common": "Shore Pine",
+  "size": "5 GAL",
+  "qty": "20",
+  "price": 18.0
+ },
+ {
+  "botanical": "Polystichum Munitum",
+  "common": "Sword Fern",
+  "size": "BR",
+  "qty": "1200",
+  "price": 2.0
+ },
+ {
+  "botanical": "Polystichum Munitum",
+  "common": "Sword Fern",
+  "size": "1 GAL",
+  "qty": "175",
+  "price": 3.75
+ },
+ {
+  "botanical": "Potentilla Gracilis",
+  "common": "Graceful Cinquefoil",
+  "size": "10\" PLUG",
+  "qty": "850",
+  "price": 2.5
+ },
+ {
+  "botanical": "Potentilla Gracilis",
+  "common": "Graceful Cinquefoil",
+  "size": "1 GAL",
+  "qty": "42",
+  "price": 5.75
+ },
+ {
+  "botanical": "Quercus Garryana",
+  "common": "Oregon White Oak",
+  "size": "LARGE DEEP",
+  "qty": "175",
+  "price": 3.5
+ },
+ {
+  "botanical": "Ribes Aureum",
+  "common": "Golden Currant",
+  "size": "2 GAL",
+  "qty": "40",
+  "price": 10.0
+ },
+ {
+  "botanical": "Ribes Sanguinium",
+  "common": "Red Flowering Currant",
+  "size": "2 GAL",
+  "qty": "50",
+  "price": 8.5
+ },
+ {
+  "botanical": "Rubus Parviflorus",
+  "common": "Thimbleberry",
+  "size": "1 GAL",
+  "qty": "65",
+  "price": 5.0
+ },
+ {
+  "botanical": "Rubus Leucodermis",
+  "common": "Blackcap",
+  "size": "10\" PLUG",
+  "qty": "500",
+  "price": 2.25
+ },
+ {
+  "botanical": "Rubus Ursinus",
+  "common": "Trailing Blackberry",
+  "size": "10\u201d CONE",
+  "qty": "250",
+  "price": 3.0
+ },
+ {
+  "botanical": "Sambucus Racemosa",
+  "common": "Red Elderberry",
+  "size": "1 GAL",
+  "qty": "85",
+  "price": 3.5
+ },
+ {
+  "botanical": "Saxifrage Oregana",
+  "common": "Oregon Saxifrage",
+  "size": "3.5\"",
+  "qty": "175",
+  "price": 3.0
+ },
+ {
+  "botanical": "Scirpus Acutus",
+  "common": "Hardstem Bulrush",
+  "size": "TUBER",
+  "qty": "1000",
+  "price": 1.0
+ },
+ {
+  "botanical": "Scirpus Microcarpos",
+  "common": "Small Fruited Bulrush",
+  "size": "10\" PLUG",
+  "qty": "500",
+  "price": 1.45
+ },
+ {
+  "botanical": "Sedum Oreganum",
+  "common": "Oregon Stonecrop",
+  "size": "3.5\"",
+  "qty": "175",
+  "price": 2.75
+ },
+ {
+  "botanical": "Sedum Spathifolium",
+  "common": "Broadleaf Stonecrop",
+  "size": "3.5\u201d",
+  "qty": "151",
+  "price": 3.0
+ },
+ {
+  "botanical": "Sequioia Sempervirens",
+  "common": "Coastal Redwood",
+  "size": "10\" PLUG",
+  "qty": "500",
+  "price": 2.0
+ },
+ {
+  "botanical": "Sequioia Sempervirens",
+  "common": "Coastal Redwood",
+  "size": "1 GAL",
+  "qty": "208",
+  "price": 4.5
+ },
+ {
+  "botanical": "Sidalcea Hendersonii",
+  "common": "Hendersons Checker Mallow",
+  "size": "3.5\"",
+  "qty": "250",
+  "price": 3.5
+ },
+ {
+  "botanical": "Sidalcea Virgata",
+  "common": "Rose Checker Mallow",
+  "size": "1G",
+  "qty": "25",
+  "price": 6.5
+ },
+ {
+  "botanical": "Sisyrinchium Californicum",
+  "common": "Golden Eyed Grass",
+  "size": "3.5\u201d",
+  "qty": "3425",
+  "price": 2.5
+ },
+ {
+  "botanical": "Sisyrinchium Californicum",
+  "common": "Golden Eyed Grass",
+  "size": "1 GAL",
+  "qty": "40",
+  "price": 5.0
+ },
+ {
+  "botanical": "Sisyrinchium Idahoensis",
+  "common": "Blue Eyed Grass",
+  "size": "1 GAL",
+  "qty": "182",
+  "price": 5.0
+ },
+ {
+  "botanical": "Solidago Canadensis",
+  "common": "Goldenrod",
+  "size": "3.5\"",
+  "qty": "1000",
+  "price": 2.5
+ },
+ {
+  "botanical": "Symphoricarpos Albus",
+  "common": "Snowberry",
+  "size": "1 GAL",
+  "qty": "443",
+  "price": 4.0
+ },
+ {
+  "botanical": "Symphoricarpos Albus",
+  "common": "Snowberry",
+  "size": "2 GAL",
+  "qty": "30",
+  "price": 8.0
+ },
+ {
+  "botanical": "Symphotrichum Subspicatus",
+  "common": "Douglas Aster",
+  "size": "3.5\"",
+  "qty": "148",
+  "price": 2.5
+ },
+ {
+  "botanical": "Spiraea Douglasii",
+  "common": "Douglas Spiraea",
+  "size": "1GAL",
+  "qty": "250",
+  "price": 3.75
+ },
+ {
+  "botanical": "Taxus Brevifolia",
+  "common": "Pacific Yew",
+  "size": "1 GAL",
+  "qty": "102",
+  "price": 15.0
+ },
+ {
+  "botanical": "Thuja Plicata",
+  "common": "Wester Red Cedar",
+  "size": "38 PLUG",
+  "qty": "38",
+  "price": 1.5
+ },
+ {
+  "botanical": "Tolmia Menziesii",
+  "common": "Youth On Age",
+  "size": "1 GAL",
+  "qty": "65",
+  "price": 4.0
+ },
+ {
+  "botanical": "Trillium Albidum",
+  "common": "Trillium",
+  "size": "1 GAL",
+  "qty": "100",
+  "price": 12.0
+ },
+ {
+  "botanical": "Urtica Diocia",
+  "common": "Stinging Nettle",
+  "size": "3.5\"",
+  "qty": "2000",
+  "price": 2.5
+ },
+ {
+  "botanical": "Vaccinium Membanaceum",
+  "common": "Huckleberry",
+  "size": "1 GAL",
+  "qty": "75",
+  "price": 10.0
+ },
+ {
+  "botanical": "Vaccinium Ovatum",
+  "common": "Evergreen Huckleberry",
+  "size": "1 GAL",
+  "qty": "138",
+  "price": 6.0
+ },
+ {
+  "botanical": "Vaccinium Ovatum",
+  "common": "Evergreen Huckleberry",
+  "size": "2 GAL",
+  "qty": "142",
+  "price": 10.0
+ },
+ {
+  "botanical": "Vaccinium Parvifolium",
+  "common": "Red Huckleberry",
+  "size": "1 GAL",
+  "qty": "35",
+  "price": 8.0
+ },
+ {
+  "botanical": "Viburnum Edule",
+  "common": "Highbush Cranberry",
+  "size": "10\" CONE",
+  "qty": "200",
+  "price": 5.0
+ },
+ {
+  "botanical": "Viburnum Edule",
+  "common": "Highbush Cranberry",
+  "size": "1 GAL",
+  "qty": "47",
+  "price": 5.0
+ },
+ {
+  "botanical": "Viola Glabella",
+  "common": "Wood Violet",
+  "size": "3.5'",
+  "qty": "226",
+  "price": 2.5
+ },
+ {
+  "botanical": "Viola Clabella",
+  "common": "Wood Violet",
+  "size": "1 GAL",
+  "qty": "45",
+  "price": 4.0
+ },
+ {
+  "botanical": "Xerophyllum Tenax",
+  "common": "Beargrass",
+  "size": "DEEP",
+  "qty": "122",
+  "price": 5.0
+ }
+]
