@@ -12,7 +12,7 @@ export default function Footer() {
 
       {/* top strip: season note */}
       <div style={{ borderBottom: "1px solid rgba(220,234,221,0.12)", padding: "24px 28px" }}>
-        <p style={{ maxWidth: 1150, margin: "0 auto", fontSize: 14, letterSpacing: 0.3, display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
+        <p style={{ maxWidth: 1150, margin: "0 auto", fontSize: 14, letterSpacing: 0.3, display: "flex", alignItems: "center", justifyContent: "center", gap: 10, flexWrap: "wrap", textAlign: "center" }}>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e8a33d" strokeWidth="2" strokeLinecap="round"><path d="M12 22c6-3 8-8 8-14-6 0-13 3-13 12 0 1 0 1.5.5 2" /></svg>
           <span style={{ color: GREEN_PALE }}>Now at the nursery:</span> the Winter 2025 wholesale availability list is live — 103 lines of natives ready for spring projects.
           <Link href="/availability" style={{ color: "#e8a33d", textDecoration: "none", fontWeight: 600, borderBottom: "1px solid rgba(232,163,61,0.5)" }}>Browse the list →</Link>
@@ -64,8 +64,8 @@ export default function Footer() {
       </div>
 
       <div style={{ maxWidth: 1150, margin: "0 auto", padding: "18px 24px 30px", display: "flex", justifyContent: "space-between", gap: 14, flexWrap: "wrap", fontSize: 12.5, opacity: 0.75 }}>
-        <p style={{ margin: 0 }}>© Watershed Garden Works · Longview, Washington · family land since 1962</p>
-        <p style={{ margin: 0 }}>Oregon Association of Nurseries · WSNLA · Seed Savers Exchange</p>
+        <p style={{ margin: 0 }}>© Watershed Garden Works · Longview, Washington · family land since 1962 · Oregon Association of Nurseries · WSNLA · Seed Savers Exchange</p>
+        <p style={{ margin: 0 }}>Managed by <a href="https://auotam.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#e8a33d", textDecoration: "none", fontWeight: 600 }}>AUOTAM</a></p>
       </div>
     </footer>
   );
