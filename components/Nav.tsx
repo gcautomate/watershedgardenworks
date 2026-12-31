@@ -11,7 +11,7 @@ export default function Nav() {
   const [open, setOpen] = useState(false);
   return (
     <>
-      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.95)", backdropFilter: "blur(14px)", borderBottom: "1px solid rgba(20,83,45,0.08)" }}>
+      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.95)", backdropFilter: "blur(14px)" }}>
         <div style={{ maxWidth: 1240, margin: "0 auto", padding: "10px 24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}

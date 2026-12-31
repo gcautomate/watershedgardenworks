@@ -5,7 +5,7 @@ export default function Home() {
   return (
     <main>
       {/* GRANTINA-STYLE ROUNDED INSET HERO */}
-      <section style={{ position: "relative", margin: "86px 32px 56px", borderRadius: 22, overflow: "hidden", minHeight: "calc(100vh - 68px - 60px)", boxShadow: "0 18px 40px -12px rgba(28,25,23,.22)" }} className="hero-card">
+      <section style={{ position: "relative", margin: "76px 32px 56px", borderRadius: 22, overflow: "hidden", minHeight: "calc(100vh - 68px - 60px)", boxShadow: "0 18px 40px -12px rgba(28,25,23,.22)" }} className="hero-card">
         <Image src="/img/img12.jpg" alt="Inside the nursery greenhouse at Watershed Garden Works" fill priority style={{ objectFit: "cover" }} />
         <div style={{ position: "absolute", inset: 0, zIndex: 2, display: "flex", alignItems: "center", padding: "40px 6%", background: "linear-gradient(75deg, rgba(10,16,12,.74) 0%, rgba(10,16,12,.5) 34%, rgba(10,16,12,.16) 62%, rgba(10,16,12,.02) 100%)" }}>
           <div style={{ flex: 1, maxWidth: 580 }}>
@@ -79,8 +79,8 @@ export default function Home() {
       </section>
 
       {/* STORY TEASER */}
-      <section style={{ position: "relative", margin: "56px 32px", borderRadius: 22, overflow: "hidden", minHeight: "52vh", boxShadow: "0 18px 40px -12px rgba(28,25,23,.22)" }}>
-        <Image src="/img/scott-dixie.jpg" alt="Scott and Dixie Edwards" fill style={{ objectFit: "cover" }} />
+      <section className="teaser-card" style={{ position: "relative", margin: "56px 32px", borderRadius: 22, overflow: "hidden", minHeight: "52vh", boxShadow: "0 18px 40px -12px rgba(28,25,23,.22)" }}>
+        <Image src="/img/scott-dixie.jpg" alt="Scott and Dixie Edwards" fill style={{ objectFit: "cover", objectPosition: "62% center" }} />
         <div style={{ position: "absolute", inset: 0, display: "flex", alignItems: "center", padding: "40px 6%", background: "linear-gradient(75deg, rgba(10,16,12,.72) 0%, rgba(10,16,12,.4) 45%, rgba(10,16,12,.08) 100%)" }}>
           <div style={{ maxWidth: 520 }}>
             <p style={{ color: "white", fontSize: "clamp(1.25rem, 2.6vw, 1.7rem)", fontStyle: "italic", lineHeight: 1.55, marginBottom: 22, fontWeight: 400, textShadow: "0 2px 16px rgba(5,8,6,.5)" }}>

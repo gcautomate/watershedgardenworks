@@ -31,3 +31,10 @@ body {
   from { transform: scale(1.09); }
   to { transform: scale(1); }
 }
+
+@media (max-width: 760px) {
+  .hero-card { margin: 66px 14px 40px !important; min-height: calc(100vh - 66px - 70px) !important; }
+}
+@media (max-width: 760px) {
+  .teaser-card { margin: 40px 14px !important; }
+}
