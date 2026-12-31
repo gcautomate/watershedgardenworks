@@ -6,8 +6,9 @@ export const metadata = { title: "Our Story" };
 
 export default function OurStory() {
   return (
-    <main style={{ maxWidth: 800, margin: "0 auto", padding: "56px 22px 80px" }}>
-      <h1 style={{ fontSize: "clamp(30px,5vw,44px)", color: GREEN, marginBottom: 6 }}>Our Story</h1>
+    <main style={{ maxWidth: 800, margin: "0 auto", padding: "110px 22px 80px" }}>
+      <p style={{ color: GREEN, fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 12 }}>— Family land since 1962</p>
+      <h1 className="display" style={{ fontSize: "clamp(2rem,4.4vw,3.2rem)", color: "#1c2420", marginBottom: 6 }}>Our Story</h1>
       <p style={{ fontSize: 18, fontStyle: "italic", color: "#5c6f63", marginBottom: 34 }}>A long and winding path — return to the native.</p>
 
       <div style={{ position: "relative", height: 300, borderRadius: 10, overflow: "hidden", marginBottom: 34, boxShadow: "0 4px 18px rgba(0,0,0,0.1)" }}>

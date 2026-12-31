@@ -1,4 +1,5 @@
 import Image from "next/image";
+import PageHero from "../../components/PageHero";
 
 const GREEN = "#14532d";
 
@@ -9,11 +10,7 @@ const PRODUCE = "Green beans, pickling cucumbers, heirloom tomatoes, artichokes,
 export default function Farm() {
   return (
     <main>
-      <section style={{ position: "relative", height: 340, display: "flex", alignItems: "flex-end" }}>
-        <Image src="/img/img13.jpg" alt="The farm ground at Watershed Garden Works" fill priority style={{ objectFit: "cover" }} />
-        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(rgba(20,40,28,0.15), rgba(20,40,28,0.7))" }} />
-        <h1 style={{ position: "relative", color: "white", fontSize: "clamp(30px,5vw,46px)", margin: "0 auto 34px", maxWidth: 1100, padding: "0 22px", width: "100%" }}>The Farm</h1>
-      </section>
+      <PageHero eyebrow="Organic farm & CSA" title="The Farm" lede="Season by season, soil first — heirloom produce, berries, orchard fruit, eggs, and the shares that carry it all to your table." img="/img/img13.jpg" imgAlt="The farm ground" />
 
       <section style={{ maxWidth: 860, margin: "0 auto", padding: "56px 22px 40px" }}>
         <p style={{ fontSize: 19, lineHeight: 1.85 }}>

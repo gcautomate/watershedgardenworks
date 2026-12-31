@@ -4,8 +4,9 @@ export const metadata = { title: "Contact Us" };
 
 export default function Contact() {
   return (
-    <main style={{ maxWidth: 860, margin: "0 auto", padding: "56px 22px 80px" }}>
-      <h1 style={{ fontSize: "clamp(30px,5vw,42px)", color: GREEN, marginBottom: 18 }}>Contact Us</h1>
+    <main style={{ maxWidth: 860, margin: "0 auto", padding: "110px 22px 80px" }}>
+      <p style={{ color: GREEN, fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 12 }}>— We answer fast</p>
+      <h1 className="display" style={{ fontSize: "clamp(2rem,4.4vw,3.1rem)", color: "#1c2420", marginBottom: 18 }}>Contact Us</h1>
       <p style={{ fontSize: 18, lineHeight: 1.85, maxWidth: 680 }}>
         Please reach out if you have any questions about our plants or need a quote on a landscaping,
         ecology, or gardening project. Our stock is always changing — even if you don&rsquo;t see it

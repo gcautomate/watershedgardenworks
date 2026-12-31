@@ -12,18 +12,18 @@ export default function Nav() {
   return (
     <>
       <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.95)", backdropFilter: "blur(14px)" }}>
-        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "10px 24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
+        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "10px 24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, position: "relative" }}>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/wsg-logo.png" alt="Watershed Garden Works logo" style={{ width: 40, height: 40, borderRadius: 8, objectFit: "cover" }} />
             <span style={{ color: "#14532d", fontSize: 18, fontWeight: 800, letterSpacing: -0.3 }}>Watershed Garden Works</span>
           </Link>
-          <div className="wgw-desktop-links" style={{ display: "flex", gap: 20, alignItems: "center" }}>
+          <div className="wgw-desktop-links" style={{ position: "absolute", left: "50%", transform: "translateX(-50%)", display: "flex", gap: 26, alignItems: "center" }}>
             {LINKS.map(([label, href]) => (
-              <Link key={href} href={href} style={{ color: "#3f5546", textDecoration: "none", fontSize: 14, fontWeight: 600 }}>{label}</Link>
+              <Link key={href} href={href} style={{ color: "#44594b", textDecoration: "none", fontSize: 14.5, fontWeight: 450, letterSpacing: 0.2 }}>{label}</Link>
             ))}
-            <Link href="/contact" style={{ background: "#14532d", color: "#fff", padding: "9px 20px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 700, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact</Link>
           </div>
+          <Link href="/contact" className="wgw-desktop-links" style={{ background: "#14532d", color: "#fff", padding: "9px 20px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 600, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact</Link>
           <button
             aria-label="Menu"
             onClick={() => setOpen(!open)}

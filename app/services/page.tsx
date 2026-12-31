@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import PageHero from "../../components/PageHero";
 
 const GREEN = "#14532d";
 const DEEP = "#0b3d21";
@@ -9,11 +10,7 @@ export const metadata = { title: "Services" };
 export default function Services() {
   return (
     <main>
-      <section style={{ position: "relative", height: 340, display: "flex", alignItems: "flex-end" }}>
-        <Image src="/img/img11.jpg" alt="Loading plant material for a restoration project" fill priority style={{ objectFit: "cover" }} />
-        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(rgba(20,40,28,0.15), rgba(20,40,28,0.7))" }} />
-        <h1 style={{ position: "relative", color: "white", fontSize: "clamp(30px,5vw,46px)", margin: "0 auto 34px", maxWidth: 1100, padding: "0 22px", width: "100%" }}>Services</h1>
-      </section>
+      <PageHero eyebrow="Beyond the nursery rows" title="Services" lede="From a backyard habitat planting to a county-scale revegetation contract — seed collection, plant material, and installation support." img="/img/img11.jpg" imgAlt="Loading plant material" />
 
       <section style={{ maxWidth: 880, margin: "0 auto", padding: "56px 22px 30px" }}>
         <p style={{ fontSize: 19, lineHeight: 1.85 }}>

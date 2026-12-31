@@ -47,3 +47,10 @@ body {
   .feat-img { order: 1 !important; }
   .feat-split > div:last-child { order: 2 !important; }
 }
+
+/* editorial serif for all page headings — the brand voice */
+main h1, main h2 { font-family: var(--font-display), Georgia, serif; font-weight: 500; letter-spacing: -0.01em; }
+@media (max-width: 880px) {
+  .pagehero-split { grid-template-columns: 1fr !important; }
+  .pagehero-arch { max-width: 460px; width: 100%; }
+}
