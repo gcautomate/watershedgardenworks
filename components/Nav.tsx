@@ -29,7 +29,7 @@ export default function Nav() {
               <Link key={href} href={href} style={{ color: "#44594b", textDecoration: "none", fontSize: 14.5, fontWeight: 450, letterSpacing: 0.2 }}>{label}</Link>
             ))}
           </div>
-          <Link href="/contact" className="wgw-desktop-links" style={{ background: "#14532d", color: "#fff", padding: "9px 20px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 600, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact</Link>
+          <Link href="/contact" className="wgw-desktop-links" style={{ background: "#14532d", color: "#fff", padding: "9px 20px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 600, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact Us</Link>
           <button
             aria-label="Menu"
             onClick={() => setOpen(!open)}

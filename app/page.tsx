@@ -20,16 +20,16 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 76 }}>
       {/* SPLIT HERO — plantiva style: editorial left, warm photo right */}
-      <section style={{ maxWidth: 1280, margin: "0 auto", padding: "clamp(30px,5vw,70px) 32px clamp(36px,5vw,64px)", minHeight: "calc(100vh - 76px)", display: "grid", gridTemplateColumns: "minmax(0,1.05fr) minmax(0,1fr)", gap: "clamp(24px,4vw,56px)", alignItems: "center" }} className="hero-split">
+      <section style={{ maxWidth: 1280, margin: "0 auto", padding: "clamp(14px,3vh,40px) 32px clamp(18px,3vh,40px)", minHeight: "calc(100vh - 96px)", display: "grid", gridTemplateColumns: "minmax(0,1.05fr) minmax(0,1fr)", gap: "clamp(24px,4vw,56px)", alignItems: "center" }} className="hero-split">
         <div>
           <LeafEyebrow>Pacific Northwest native nursery · since 1962</LeafEyebrow>
-          <h1 className="display" style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)", lineHeight: 1.06, color: INK, margin: "0 0 22px" }}>
+          <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.6vw, 6vh), 3.6rem)", lineHeight: 1.06, color: INK, margin: "0 0 16px" }}>
             Native plants, grown from seed to seed in Longview
           </h1>
-          <p style={{ fontSize: "clamp(1rem, 1.4vw, 1.12rem)", lineHeight: 1.7, color: MUTED, margin: "0 0 30px", maxWidth: 480 }}>
+          <p style={{ fontSize: "clamp(1rem, 1.4vw, 1.12rem)", lineHeight: 1.7, color: MUTED, margin: "0 0 22px", maxWidth: 480 }}>
             A retail and wholesale nursery growing over two hundred species — with custom seed collection, revegetation services, and an organic farm on family land.
           </p>
-          <div style={{ display: "flex", gap: 26, flexWrap: "wrap", marginBottom: 34 }}>
+          <div style={{ display: "flex", gap: 26, flexWrap: "wrap", marginBottom: 26 }}>
             {[
               ["200+", "species in production"],
               ["WSDOT", "among our clients"],
@@ -48,7 +48,7 @@ export default function Home() {
             <Link href="/nursery" style={{ border: "1.5px solid #c9d4c7", color: INK, padding: "12.5px 28px", borderRadius: 8, textDecoration: "none", fontWeight: 600, fontSize: 15, background: "white" }}>About the nursery</Link>
           </div>
         </div>
-        <div style={{ position: "relative", aspectRatio: "4/4.6", borderRadius: "200px 200px 18px 18px", overflow: "hidden", boxShadow: "0 20px 60px rgba(20,60,35,0.16)" }} className="hero-arch">
+        <div style={{ position: "relative", aspectRatio: "4/4.4", maxHeight: "calc(100vh - 200px)", borderRadius: "200px 200px 18px 18px", overflow: "hidden", boxShadow: "0 20px 60px rgba(20,60,35,0.16)" }} className="hero-arch">
           <Image src="/img/img09.jpg" alt="Nursery rows at Watershed Garden Works" fill priority style={{ objectFit: "cover" }} />
         </div>
       </section>
