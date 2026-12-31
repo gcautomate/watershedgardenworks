@@ -1,4 +1,6 @@
+"use client";
 import Link from "next/link";
+import { useState } from "react";
 
 const LINKS: [string, string][] = [
   ["Nursery", "/nursery"], ["Farm", "/farm"], ["Our Story", "/our-story"],
@@ -6,17 +8,49 @@ const LINKS: [string, string][] = [
 ];
 
 export default function Nav() {
+  const [open, setOpen] = useState(false);
   return (
-    <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.92)", backdropFilter: "blur(14px)", borderBottom: "1px solid rgba(20,83,45,0.08)" }}>
-      <div style={{ maxWidth: 1240, margin: "0 auto", padding: "15px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: 10 }}>
-        <Link href="/" style={{ color: "#14532d", fontSize: 20, fontWeight: 800, textDecoration: "none", letterSpacing: -0.3 }}>Watershed Garden Works</Link>
-        <div style={{ display: "flex", gap: 20, flexWrap: "wrap", alignItems: "center" }}>
-          {LINKS.map(([label, href]) => (
-            <Link key={href} href={href} style={{ color: "#3f5546", textDecoration: "none", fontSize: 14, fontWeight: 600 }}>{label}</Link>
-          ))}
-          <Link href="/contact" style={{ background: "#14532d", color: "#fff", padding: "9px 22px", borderRadius: 999, textDecoration: "none", fontSize: 14, fontWeight: 700, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact</Link>
+    <>
+      <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.95)", backdropFilter: "blur(14px)", borderBottom: "1px solid rgba(20,83,45,0.08)" }}>
+        <div style={{ maxWidth: 1240, margin: "0 auto", padding: "10px 24px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10 }}>
+          <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/img/wsg-logo.png" alt="Watershed Garden Works logo" style={{ width: 40, height: 40, borderRadius: 8, objectFit: "cover" }} />
+            <span style={{ color: "#14532d", fontSize: 18, fontWeight: 800, letterSpacing: -0.3 }}>Watershed Garden Works</span>
+          </Link>
+          <div className="wgw-desktop-links" style={{ display: "flex", gap: 20, alignItems: "center" }}>
+            {LINKS.map(([label, href]) => (
+              <Link key={href} href={href} style={{ color: "#3f5546", textDecoration: "none", fontSize: 14, fontWeight: 600 }}>{label}</Link>
+            ))}
+            <Link href="/contact" style={{ background: "#14532d", color: "#fff", padding: "9px 20px", borderRadius: 999, textDecoration: "none", fontSize: 13.5, fontWeight: 700, boxShadow: "0 1px 4px rgba(20,83,45,.3)" }}>Contact</Link>
+          </div>
+          <button
+            aria-label="Menu"
+            onClick={() => setOpen(!open)}
+            className="wgw-burger"
+            style={{ display: "none", background: "none", border: "none", cursor: "pointer", padding: 8 }}
+          >
+            <div style={{ width: 24, height: 2.5, background: "#14532d", margin: "5px 0", borderRadius: 2, transition: "all .25s", transform: open ? "rotate(45deg) translate(5px, 5px)" : "none" }} />
+            <div style={{ width: 24, height: 2.5, background: "#14532d", margin: "5px 0", borderRadius: 2, opacity: open ? 0 : 1, transition: "all .2s" }} />
+            <div style={{ width: 24, height: 2.5, background: "#14532d", margin: "5px 0", borderRadius: 2, transition: "all .25s", transform: open ? "rotate(-45deg) translate(5px, -5px)" : "none" }} />
+          </button>
         </div>
-      </div>
-    </nav>
+      </nav>
+      {/* mobile drawer */}
+      {open && (
+        <div style={{ position: "fixed", top: 61, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#faf7f2", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={() => setOpen(false)}>
+          {LINKS.map(([label, href]) => (
+            <Link key={href} href={href} style={{ color: "#14532d", textDecoration: "none", fontSize: 22, fontWeight: 700, padding: "14px 0", borderBottom: "1px solid rgba(20,83,45,0.09)" }}>{label}</Link>
+          ))}
+          <Link href="/contact" style={{ marginTop: 20, background: "#14532d", color: "#fff", padding: "14px 22px", borderRadius: 999, textDecoration: "none", fontSize: 16, fontWeight: 700, textAlign: "center" }}>Contact Us</Link>
+        </div>
+      )}
+      <style>{`
+        @media (max-width: 860px) {
+          .wgw-desktop-links { display: none !important; }
+          .wgw-burger { display: block !important; }
+        }
+      `}</style>
+    </>
   );
 }
