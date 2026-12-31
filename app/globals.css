@@ -54,3 +54,5 @@ main h1, main h2 { font-family: var(--font-display), Georgia, serif; font-weight
   .pagehero-split { grid-template-columns: 1fr !important; }
   .pagehero-arch { max-width: 460px; width: 100%; }
 }
+
+body { zoom: 1.1; }

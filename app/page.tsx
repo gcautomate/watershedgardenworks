@@ -18,7 +18,7 @@ function LeafEyebrow({ children, center }: { children: React.ReactNode; center?:
 
 export default function Home() {
   return (
-    <main style={{ paddingTop: 62 }}>
+    <main style={{ paddingTop: 76 }}>
       {/* SPLIT HERO — plantiva style: editorial left, warm photo right */}
       <section style={{ maxWidth: 1280, margin: "0 auto", padding: "clamp(30px,5vw,70px) 32px clamp(36px,5vw,64px)", display: "grid", gridTemplateColumns: "minmax(0,1.05fr) minmax(0,1fr)", gap: "clamp(24px,4vw,56px)", alignItems: "center" }} className="hero-split">
         <div>

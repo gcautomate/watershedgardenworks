@@ -11,7 +11,7 @@ export default function Footer() {
       <svg width="300" height="300" viewBox="0 0 24 24" fill="none" stroke="rgba(220,234,221,0.04)" strokeWidth="0.7" style={{ position: "absolute", left: -80, bottom: -80, transform: "rotate(-30deg)", pointerEvents: "none" }}><path d="M12 22c6-3 8-8 8-14-6 0-13 3-13 12 0 1 0 1.5.5 2" /></svg>
 
       {/* top strip: season note */}
-      <div style={{ borderBottom: "1px solid rgba(220,234,221,0.12)", padding: "20px 24px" }}>
+      <div style={{ borderBottom: "1px solid rgba(220,234,221,0.12)", padding: "24px 28px" }}>
         <p style={{ maxWidth: 1150, margin: "0 auto", fontSize: 14, letterSpacing: 0.3, display: "flex", alignItems: "center", gap: 10, flexWrap: "wrap" }}>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#e8a33d" strokeWidth="2" strokeLinecap="round"><path d="M12 22c6-3 8-8 8-14-6 0-13 3-13 12 0 1 0 1.5.5 2" /></svg>
           <span style={{ color: GREEN_PALE }}>Now at the nursery:</span> the Winter 2025 wholesale availability list is live — 103 lines of natives ready for spring projects.
