@@ -16,7 +16,7 @@ export default function Availability() {
   }, [q]);
 
   return (
-    <main style={{ maxWidth: 1000, margin: "0 auto", padding: "118px 22px 70px" }}>
+    <main style={{ maxWidth: 1000, margin: "0 auto", padding: "136px 22px 70px" }}>
       <p style={{ color: "#14532d", fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 12 }}>— Winter 2025 · updated seasonally</p>
       <h1 className="display" style={{ fontSize: "clamp(1.9rem,4.2vw,3rem)", color: "#1c2420", marginBottom: 8 }}>Wholesale Availability</h1>
       <p style={{ fontSize: 16.5, marginBottom: 6 }}>Winter 2025 list — botanical name, common name, size, quantity, and price for plants in production.</p>

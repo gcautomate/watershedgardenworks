@@ -6,7 +6,7 @@ const MUTED = "#5c6b60";
 
 export default function PageHero({ eyebrow, title, lede, img, imgAlt }: { eyebrow: string; title: string; lede?: string; img: string; imgAlt: string }) {
   return (
-    <section style={{ maxWidth: 1150, margin: "0 auto", padding: "clamp(90px,12vh,130px) 32px clamp(30px,4vw,54px)", display: "grid", gridTemplateColumns: "minmax(0,1.15fr) minmax(0,0.85fr)", gap: "clamp(24px,4vw,60px)", alignItems: "center" }} className="pagehero-split">
+    <section style={{ maxWidth: 1150, margin: "0 auto", padding: "clamp(124px,15vh,150px) 32px clamp(30px,4vw,54px)", display: "grid", gridTemplateColumns: "minmax(0,1.15fr) minmax(0,0.85fr)", gap: "clamp(24px,4vw,60px)", alignItems: "center" }} className="pagehero-split">
       <div>
         <p style={{ display: "flex", alignItems: "center", gap: 8, color: GREEN, fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 14 }}>
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke={GREEN} strokeWidth="2" strokeLinecap="round"><path d="M12 22c6-3 8-8 8-14-6 0-13 3-13 12 0 1 0 1.5.5 2" /></svg>

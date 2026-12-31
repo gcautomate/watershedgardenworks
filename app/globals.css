@@ -58,7 +58,7 @@ main h1, main h2 { font-family: var(--font-display), Georgia, serif; font-weight
 body { zoom: 1.1; }
 
 @media (max-width: 880px) {
-  main > section:first-child {
+  main > section.hero-split {
     height: auto !important;
     min-height: 0 !important;
     padding-top: 34px !important;
@@ -68,6 +68,6 @@ body { zoom: 1.1; }
 }
 
 @media (max-width: 880px) {
-  .pagehero-split { padding-top: 100px !important; padding-bottom: 8px !important; gap: 20px !important; }
+  .pagehero-split { padding-bottom: 8px !important; gap: 20px !important; }
   .pagehero-arch { aspect-ratio: 4/3 !important; border-radius: 90px 90px 14px 14px !important; }
 }

@@ -60,7 +60,7 @@ function Leaf() {
 export default function Resources() {
   return (
     <main style={{ padding: "0 0 90px" }}>
-      <section style={{ maxWidth: 980, margin: "0 auto", padding: "124px 28px 8px", textAlign: "center" }}>
+      <section style={{ maxWidth: 980, margin: "0 auto", padding: "140px 28px 8px", textAlign: "center" }}>
         <p style={{ display: "inline-flex", alignItems: "center", gap: 8, color: GREEN, fontSize: 13.5, fontWeight: 600, letterSpacing: 0.4, marginBottom: 12 }}>
           <Leaf /> Sources, learning & community
         </p>
