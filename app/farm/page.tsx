@@ -10,7 +10,7 @@ const PRODUCE = "Green beans, pickling cucumbers, heirloom tomatoes, artichokes,
 export default function Farm() {
   return (
     <main>
-      <PageHero eyebrow="Organic farm & CSA" title="The Farm" lede="Season by season, soil first — heirloom produce, berries, orchard fruit, eggs, and the shares that carry it all to your table." img="/img/img13.jpg" imgAlt="The farm ground" />
+      <PageHero eyebrow="Organic farm & CSA" title="The Farm" lede="Season by season, soil first — heirloom produce, berries, orchard fruit, eggs, and the shares that carry it all to your table." img="/img/harvest-trays.jpg" imgAlt="Fresh harvest trays from the farm" />
 
       <section style={{ maxWidth: 860, margin: "0 auto", padding: "56px 22px 40px" }}>
         <p style={{ fontSize: 19, lineHeight: 1.85 }}>
