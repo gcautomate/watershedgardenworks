@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const GREEN = "#2d5a3d";
+const GREEN = "#14532d";
 
 export const metadata = { title: "The Nursery" };
 
@@ -31,7 +31,7 @@ export default function Nursery() {
           possibility we have it. Inquire for wholesale and retail prices.
         </p>
         <div style={{ margin: "34px 0 10px" }}>
-          <Link href="/availability" style={{ background: "#e8a33d", color: "#1c3a27", padding: "14px 30px", borderRadius: 6, textDecoration: "none", fontWeight: 700, fontSize: 16 }}>See the current availability list</Link>
+          <Link href="/availability" style={{ background: "#e8a33d", color: "#0b3d21", padding: "14px 30px", borderRadius: 6, textDecoration: "none", fontWeight: 700, fontSize: 16 }}>See the current availability list</Link>
         </div>
       </section>
 

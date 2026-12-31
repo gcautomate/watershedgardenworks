@@ -1,4 +1,4 @@
-const GREEN = "#2d5a3d";
+const GREEN = "#14532d";
 
 export const metadata = { title: "Resources" };
 

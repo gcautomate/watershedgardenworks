@@ -17,11 +17,11 @@ export default function Availability() {
 
   return (
     <main style={{ maxWidth: 1000, margin: "0 auto", padding: "48px 22px 70px" }}>
-      <h1 style={{ fontSize: "clamp(28px,4.6vw,40px)", color: "#2d5a3d", marginBottom: 8 }}>Wholesale Availability</h1>
+      <h1 style={{ fontSize: "clamp(28px,4.6vw,40px)", color: "#14532d", marginBottom: 8 }}>Wholesale Availability</h1>
       <p style={{ fontSize: 16.5, marginBottom: 6 }}>Winter 2025 list — botanical name, common name, size, quantity, and price for plants in production.</p>
       <p style={{ fontSize: 15, color: "#5c6f63", marginBottom: 24 }}>
-        Stock changes constantly — call <a href="tel:+13604236456" style={{ color: "#2d5a3d" }}>360-423-6456</a> or email{" "}
-        <a href="mailto:dixie@watershedgardenworks.com" style={{ color: "#2d5a3d" }}>dixie@watershedgardenworks.com</a> to confirm current quantities and retail pricing.
+        Stock changes constantly — call <a href="tel:+13604236456" style={{ color: "#14532d" }}>360-423-6456</a> or email{" "}
+        <a href="mailto:dixie@watershedgardenworks.com" style={{ color: "#14532d" }}>dixie@watershedgardenworks.com</a> to confirm current quantities and retail pricing.
       </p>
       <input
         value={q}
@@ -33,7 +33,7 @@ export default function Availability() {
       <div style={{ overflowX: "auto", background: "white", borderRadius: 10, boxShadow: "0 4px 18px rgba(0,0,0,0.07)" }}>
         <table style={{ width: "100%", borderCollapse: "collapse", fontSize: 15.5, minWidth: 620 }}>
           <thead>
-            <tr style={{ background: "#1c3a27", color: "white", textAlign: "left" }}>
+            <tr style={{ background: "#0b3d21", color: "white", textAlign: "left" }}>
               <th style={{ padding: "12px 16px" }}>Botanical name</th>
               <th style={{ padding: "12px 16px" }}>Common name</th>
               <th style={{ padding: "12px 16px" }}>Size</th>

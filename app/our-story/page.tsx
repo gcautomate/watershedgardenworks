@@ -1,6 +1,6 @@
 import Image from "next/image";
 
-const GREEN = "#2d5a3d";
+const GREEN = "#14532d";
 
 export const metadata = { title: "Our Story" };
 

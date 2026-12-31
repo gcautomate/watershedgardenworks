@@ -1,8 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const GREEN = "#2d5a3d";
-const DEEP = "#1c3a27";
+const GREEN = "#14532d";
+const DEEP = "#0b3d21";
 
 export const metadata = { title: "Services" };
 
