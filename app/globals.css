@@ -71,3 +71,8 @@ body { zoom: 1.1; }
   .pagehero-split { padding-bottom: 8px !important; gap: 20px !important; }
   .pagehero-arch { aspect-ratio: 4/3 !important; border-radius: 90px 90px 14px 14px !important; }
 }
+
+.wsg-footer-grid { grid-template-columns: repeat(4, 1fr) !important; }
+@media (max-width: 880px) {
+  .wsg-footer-grid { grid-template-columns: 1fr !important; gap: 28px !important; }
+}

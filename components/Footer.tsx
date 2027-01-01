@@ -19,11 +19,11 @@ export default function Footer() {
         </p>
       </div>
 
-      <div style={{ maxWidth: 1150, margin: "0 auto", padding: "52px 24px 10px", display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: 36, fontSize: 14.5, lineHeight: 1.85, position: "relative" }}>
+      <div style={{ maxWidth: 1150, margin: "0 auto", padding: "52px 24px 10px", display: "grid", gap: 36, fontSize: 14.5, lineHeight: 1.85, position: "relative" }} className="wsg-footer-grid">
         <div>
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/img/wsg-logo.png" alt="" style={{ width: 34, height: 34, borderRadius: 7, objectFit: "cover", filter: "brightness(1.15)" }} />
+            <img src="/img/wsg-logo.png" alt="" style={{ width: 36, height: "auto", objectFit: "contain", filter: "brightness(1.15)" }} />
             <p style={{ color: "white", fontWeight: 700, fontSize: 16.5, margin: 0 }}>Watershed Garden Works</p>
           </div>
           <p>Retail &amp; wholesale nursery specializing in Pacific Northwest native plants, with an organic farm, in Longview, Washington.</p>
