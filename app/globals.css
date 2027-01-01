@@ -61,7 +61,7 @@ body { zoom: 1.1; }
   main > section.hero-split {
     height: auto !important;
     min-height: 0 !important;
-    padding-top: 128px !important;
+    padding-top: 92px !important;
     padding-bottom: 40px !important;
   }
   .hero-arch { aspect-ratio: 4/3.4 !important; max-height: none !important; }

@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 76 }}>
       {/* SPLIT HERO — plantiva style: editorial left, warm photo right */}
-      <section style={{ maxWidth: 1214, margin: "0 auto", padding: "132px 32px 48px", height: "calc(100vh / 1.1 - 102px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)", justifyContent: "center" }} className="hero-split">
+      <section style={{ maxWidth: 1214, margin: "0 auto", padding: "76px 32px 32px", height: "calc(100vh / 1.1 - 102px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)", justifyContent: "center" }} className="hero-split">
         <div>
           <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.6vw, 6vh), 3.6rem)", lineHeight: 1.06, color: INK, margin: "0 0 16px" }}>
             Native plants, grown from seed to seed in Longview
