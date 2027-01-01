@@ -26,7 +26,7 @@ export default function Nav() {
           </span>
         </div>
         <div style={{ maxWidth: 1240, margin: "0 auto", padding: "16px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, position: "relative" }}>
-          <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
+          <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={(e) => { setOpen(false); if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/wsg-logo.png" alt="Watershed Garden Works" style={{ width: 44, height: 44, borderRadius: 8, objectFit: "cover" }} />
           </Link>
@@ -50,7 +50,7 @@ export default function Nav() {
       </nav>
       {/* mobile drawer */}
       {open && (
-        <div style={{ position: "fixed", top: 87, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#faf7f2", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={() => setOpen(false)}>
+        <div style={{ position: "fixed", top: 87, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#faf7f2", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={(e) => { setOpen(false); if (window.location.pathname === "/") { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); } }}>
           {LINKS.map(([label, href]) => (
             <Link key={href} href={href} style={{ color: "#14532d", textDecoration: "none", fontSize: 22, fontWeight: 700, padding: "14px 0", borderBottom: "1px solid rgba(20,83,45,0.09)" }}>{label}</Link>
           ))}
