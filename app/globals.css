@@ -72,7 +72,7 @@ body { zoom: 1.1; }
   .pagehero-arch { aspect-ratio: 4/3 !important; border-radius: 90px 90px 14px 14px !important; }
 }
 
-.wsg-footer-grid { grid-template-columns: repeat(4, 1fr) !important; }
+.wsg-footer-grid { grid-template-columns: minmax(0,300px) auto auto auto !important; justify-content: space-between !important; }
 @media (max-width: 880px) {
   .wsg-footer-grid { grid-template-columns: 1fr !important; gap: 28px !important; }
 }
