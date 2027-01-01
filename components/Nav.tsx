@@ -19,6 +19,12 @@ export default function Nav() {
   return (
     <>
       <nav style={{ position: "fixed", top: 0, left: 0, right: 0, zIndex: 50, background: "rgba(250,247,242,0.95)", backdropFilter: "blur(14px)", borderBottom: scrolled ? "1px solid rgba(20,83,45,0.18)" : "1px solid transparent", transition: "border-color .25s" }}>
+        <div style={{ background: "#0b3d21", padding: "5px 28px", textAlign: "center" }}>
+          <span style={{ color: "rgba(255,255,255,0.88)", fontSize: 12, letterSpacing: 0.3 }}>
+            Reserve your spring plants & CSA share —{" "}
+            <a href="https://buy.stripe.com/4gM8wR7m3eQweMpaDk7N60w" target="_blank" rel="noopener noreferrer" style={{ color: "#ffd166", fontWeight: 600, textDecoration: "none", borderBottom: "1px solid rgba(255,209,102,0.5)" }}>Subscribe →</a>
+          </span>
+        </div>
         <div style={{ maxWidth: 1240, margin: "0 auto", padding: "16px 28px", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 10, position: "relative" }}>
           <Link href="/" style={{ display: "inline-flex", alignItems: "center", gap: 10, textDecoration: "none" }} onClick={() => setOpen(false)}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -44,7 +50,7 @@ export default function Nav() {
       </nav>
       {/* mobile drawer */}
       {open && (
-        <div style={{ position: "fixed", top: 61, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#faf7f2", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={() => setOpen(false)}>
+        <div style={{ position: "fixed", top: 87, left: 0, right: 0, bottom: 0, zIndex: 49, background: "#faf7f2", padding: "28px 24px", display: "flex", flexDirection: "column", gap: 4 }} onClick={() => setOpen(false)}>
           {LINKS.map(([label, href]) => (
             <Link key={href} href={href} style={{ color: "#14532d", textDecoration: "none", fontSize: 22, fontWeight: 700, padding: "14px 0", borderBottom: "1px solid rgba(20,83,45,0.09)" }}>{label}</Link>
           ))}
