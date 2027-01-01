@@ -24,7 +24,6 @@ export default function Footer() {
           <div style={{ display: "flex", alignItems: "center", gap: 10, marginBottom: 12 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/img/wsg-logo.png" alt="" style={{ width: 36, height: "auto", objectFit: "contain", filter: "brightness(1.15)" }} />
-            <p style={{ color: "white", fontWeight: 700, fontSize: 16.5, margin: 0 }}>Watershed Garden Works</p>
           </div>
           <p>Retail &amp; wholesale nursery specializing in Pacific Northwest native plants, with an organic farm, in Longview, Washington.</p>
           <p style={{ fontStyle: "italic", fontSize: 13.5, opacity: 0.8 }}>&ldquo;It&rsquo;s always a pleasure when we can be involved in something from seed to seed.&rdquo;</p>
