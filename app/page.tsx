@@ -20,7 +20,7 @@ export default function Home() {
   return (
     <main style={{ paddingTop: 76 }}>
       {/* SPLIT HERO — plantiva style: editorial left, warm photo right */}
-      <section style={{ maxWidth: 1214, margin: "0 auto", padding: "76px 32px 32px", height: "calc(100vh / 1.1 - 102px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,1fr) minmax(0,1fr)", gap: "clamp(28px,4vw,64px)", justifyContent: "center" }} className="hero-split">
+      <section style={{ maxWidth: 1214, margin: "0 auto", padding: "76px 32px 32px", height: "calc(100vh / 1.1 - 102px)", minHeight: 560, alignItems: "center", display: "grid", gridTemplateColumns: "minmax(0,540px) auto", gap: "clamp(28px,4vw,64px)", justifyContent: "center" }} className="hero-split">
         <div>
           <h1 className="display" style={{ fontSize: "clamp(2rem, min(4.6vw, 6vh), 3.6rem)", lineHeight: 1.06, color: INK, margin: "0 0 16px" }}>
             Native plants, grown from seed to seed in Longview
@@ -47,7 +47,7 @@ export default function Home() {
             <Link href="/nursery" style={{ border: "1.5px solid #c9d4c7", color: INK, padding: "12.5px 28px", borderRadius: 8, textDecoration: "none", fontWeight: 600, fontSize: 15, background: "white" }}>About the nursery</Link>
           </div>
         </div>
-        <div style={{ position: "relative", aspectRatio: "4/4.2", maxHeight: "calc(100vh / 1.1 - 198px)", borderRadius: "200px 200px 18px 18px", overflow: "hidden", boxShadow: "0 20px 60px rgba(20,60,35,0.16)" }} className="hero-arch">
+        <div style={{ position: "relative", aspectRatio: "4/4.2", height: "min(560px, calc(100vh / 1.1 - 198px))", borderRadius: "200px 200px 18px 18px", overflow: "hidden", boxShadow: "0 20px 60px rgba(20,60,35,0.16)" }} className="hero-arch">
           <Image src="/img/img09.jpg" alt="Nursery rows at Watershed Garden Works" fill priority style={{ objectFit: "cover" }} />
         </div>
       </section>
